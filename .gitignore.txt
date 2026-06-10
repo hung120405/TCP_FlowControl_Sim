@@ -1,0 +1,15 @@
+# Các file sinh ra do biên dịch C++
+out/
+Makefile
+*_m.cc
+*_m.h
+
+# Các file kết quả mô phỏng (Không đưa lên Git vì rất nặng)
+results/
+*.vec
+*.sca
+*.vci
+
+# File cấu hình riêng của IDE
+.metadata/
+.oppfeatures
